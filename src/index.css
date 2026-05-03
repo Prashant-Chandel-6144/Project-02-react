@@ -1,0 +1,120 @@
+:root {
+  /* Chai Theme - Warm, Earthy Tones */
+  --text: #5c4033;
+  --text-h: #3e2723;
+  --bg: #fef5e7;
+  --border: #e8d4c0;
+  --code-bg: #f5e6d3;
+  --accent: #c85a3a;
+  --accent-bg: rgba(200, 90, 58, 0.1);
+  --accent-border: rgba(200, 90, 58, 0.4);
+  --social-bg: rgba(245, 230, 211, 0.6);
+  --shadow:
+    rgba(139, 69, 19, 0.15) 0 10px 15px -3px, rgba(139, 69, 19, 0.08) 0 4px 6px -2px;
+
+  /* Chai Color Palette */
+  --chai-dark: #3e2723;
+  --chai-brown: #8b6f47;
+  --chai-tan: #c19a6b;
+  --chai-cream: #ffe4b5;
+  --chai-gold: #d2691e;
+  --chai-rust: #a0522d;
+
+  --sans: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --heading: system-ui, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, Consolas, monospace;
+
+  font: 18px/145% var(--sans);
+  letter-spacing: 0.18px;
+  color-scheme: light dark;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  @media (max-width: 1024px) {
+    font-size: 16px;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --text: #e8d4c0;
+    --text-h: #ffe4b5;
+    --bg: #3e2723;
+    --border: #5c4033;
+    --code-bg: #2c1810;
+    --accent: #e8a76a;
+    --accent-bg: rgba(232, 167, 106, 0.15);
+    --accent-border: rgba(232, 167, 106, 0.5);
+    --social-bg: rgba(60, 40, 35, 0.6);
+    --shadow:
+      rgba(0, 0, 0, 0.5) 0 10px 15px -3px, rgba(0, 0, 0, 0.3) 0 4px 6px -2px;
+  }
+
+  #social .button-icon {
+    filter: invert(1) brightness(2);
+  }
+}
+
+body {
+  margin: 0;
+}
+
+#root {
+  width: 1126px;
+  max-width: 100%;
+  margin: 0 auto;
+  text-align: center;
+  border-inline: 1px solid var(--border);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+}
+
+h1,
+h2 {
+  font-family: var(--heading);
+  font-weight: 500;
+  color: var(--text-h);
+}
+
+h1 {
+  font-size: 56px;
+  letter-spacing: -1.68px;
+  margin: 32px 0;
+  @media (max-width: 1024px) {
+    font-size: 36px;
+    margin: 20px 0;
+  }
+}
+h2 {
+  font-size: 24px;
+  line-height: 118%;
+  letter-spacing: -0.24px;
+  margin: 0 0 8px;
+  @media (max-width: 1024px) {
+    font-size: 20px;
+  }
+}
+p {
+  margin: 0;
+}
+
+code,
+.counter {
+  font-family: var(--mono);
+  display: inline-flex;
+  border-radius: 4px;
+  color: var(--text-h);
+}
+
+code {
+  font-size: 15px;
+  line-height: 135%;
+  padding: 4px 8px;
+  background: var(--code-bg);
+}
